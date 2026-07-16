@@ -1,0 +1,22 @@
+# ALLOW SPECIFIC LLM & AI BOTS
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Anthropic-AI
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Do not index this site in Search Engines
+User-agent: *
+Disallow: /
