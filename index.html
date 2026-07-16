@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christian Kindler — CV</title>
+<meta name="description" content="Christian Kindler — Senior Consultant, Full-Stack Data Scientist &amp; Software Engineer. 25+ years across banking technology, quantitative finance and AI-driven automation.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23111111'/%3E%3Ctext x='50' y='67' font-family='Arial, Helvetica, sans-serif' font-size='42' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ECK%3C/text%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Christian Kindler",
+  "jobTitle": "Senior Consultant · Full-Stack Data Scientist · Software Engineer",
+  "url": "https://kic.github.io/",
+  "sameAs": [
+    "https://www.linkedin.com/in/christiankindler/",
+    "https://github.com/KIC"
+  ],
+  "email": "mailto:ch9.ki7@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Winterthur",
+    "addressRegion": "Zürich",
+    "addressCountry": "CH"
+  },
+  "worksFor": {
+    "@type": "Organization",
+    "name": "BAIT Consult AG"
+  },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "PEF Privatuniversität für Management, Vienna" },
+    { "@type": "EducationalOrganization", "name": "Berufsmittelschule Liechtenstein, Vaduz" }
+  ],
+  "knowsAbout": [
+    "Avaloq", "GEOS", "Kondor+", "Murex", "ARTS", "Mambu", "SWIFT",
+    "Python", "Java", "SQL / PL-SQL", "Apache Airflow", "Oracle Database",
+    "LLMs", "RAG", "Computer Vision", "YOLO", "OCR", "NLP", "Prompt Engineering",
+    "Quantitative Finance", "OTC Derivatives", "Portfolio Optimization", "Risk Management (CVaR/VaR)",
+    "Data Engineering", "Data Warehousing", "Tableau"
+  ]
+}
+</script>
+
+<style>
+:root{
+  --black:#111111;
+  --ink:#1c1c1c;
+  --gray-800:#333333;
+  --gray-600:#555555;
+  --gray-500:#6f6f6f;
+  --gray-300:#cfcfcf;
+  --gray-200:#e2e2e2;
+  --gray-100:#f4f4f4;
+  --white:#ffffff;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", "Roboto Mono", Consolas, monospace;
+}
+*{ margin:0; padding:0; box-sizing:border-box; }
+body{
+  font-family:var(--sans);
+  font-size:15px;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.55;
+}
+a{ color:inherit; }
+.page{ max-width:960px; margin:0 auto; }
+
+/* ---------- Toolbar ---------- */
+#toolbar{
+  position:sticky; top:0; z-index:10;
+  background:var(--white);
+  border-bottom:1px solid var(--gray-300);
+  padding:10px 20px;
+  display:flex; flex-wrap:wrap; align-items:center; gap:10px 18px;
+  font-size:13px;
+}
+#toolbar .tb-group{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+#toolbar .tb-label{ font-weight:700; text-transform:uppercase; letter-spacing:.05em; font-size:11px; color:var(--gray-600); margin-right:2px; }
+#toolbar .sep{ width:1px; align-self:stretch; background:var(--gray-200); }
+.btn{
+  font-family:inherit; font-size:12.5px; font-weight:600;
+  background:var(--white); color:var(--ink);
+  border:1px solid var(--gray-300); border-radius:4px;
+  padding:5px 11px; cursor:pointer;
+}
+.btn:hover{ border-color:var(--gray-600); }
+.btn.active{ background:var(--black); color:var(--white); border-color:var(--black); }
+.btn-primary{ background:var(--black); color:var(--white); border-color:var(--black); }
+.btn-primary:hover{ background:var(--ink); }
+.lang-switch{ display:flex; border:1px solid var(--gray-300); border-radius:4px; overflow:hidden; }
+.lang-switch .btn{ border:none; border-radius:0; }
+.lang-switch .btn + .btn{ border-left:1px solid var(--gray-300); }
+.checkline{ display:flex; align-items:center; gap:5px; font-size:12.5px; }
+.checkline input{ accent-color:var(--black); }
+.chip{
+  font-family:inherit; font-size:12px; font-weight:600;
+  background:var(--white); color:var(--gray-700);
+  border:1px solid var(--gray-300); border-radius:14px;
+  padding:4px 11px; cursor:pointer;
+}
+.chip.active{ background:var(--black); color:var(--white); border-color:var(--black); }
+#toolbar-sections, #toolbar-tags{ display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; }
+
+/* ---------- Header ---------- */
+header.cv-header{
+  padding:34px 20px 20px;
+  border-bottom:2px solid var(--black);
+}
+header.cv-header h1{
+  font-family:var(--serif);
+  font-size:2.1rem;
+  font-weight:700;
+  letter-spacing:.01em;
+}
+header.cv-header .tagline{
+  margin-top:4px;
+  font-size:.95rem;
+  color:var(--gray-600);
+  letter-spacing:.02em;
+}
+.contact-row{
+  margin-top:12px;
+  display:flex; flex-wrap:wrap; gap:6px 18px;
+  font-size:.85rem;
+  color:var(--gray-800);
+}
+.contact-row a{ text-decoration:none; border-bottom:1px solid var(--gray-300); }
+.contact-row a:hover{ border-color:var(--black); }
+
+.print-only{ display:none; }
+
+/* ---------- Layout ---------- */
+#cv-layout{
+  display:grid;
+  grid-template-columns:minmax(200px,270px) 1fr;
+  gap:0 36px;
+  padding:0 20px 30px;
+}
+aside#sidebar{
+  border-right:1px solid var(--gray-200);
+  padding-right:24px;
+  padding-top:6px;
+}
+main#main-column{ padding-top:6px; }
+
+.cv-section{ margin-top:26px; }
+.cv-section:first-child{ margin-top:6px; }
+.section-title{
+  font-size:.74rem;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.14em;
+  color:var(--black);
+  border-bottom:2px solid var(--black);
+  padding-bottom:6px;
+  margin-bottom:13px;
+}
+
+/* ---------- Summary ---------- */
+.summary-text{ font-size:.96rem; color:var(--gray-800); line-height:1.7; }
+
+/* ---------- Experience & projects ---------- */
+.entry{
+  border-left:3px solid var(--black);
+  padding-left:13px;
+  margin-bottom:17px;
+}
+.entry-title{ font-size:.98rem; font-weight:700; color:var(--black); }
+.entry-org{ font-size:.86rem; font-weight:600; color:var(--gray-800); margin-top:1px; }
+.entry-meta{ font-size:.76rem; color:var(--gray-500); margin:3px 0 6px; }
+.entry-meta .period{ font-weight:600; color:var(--gray-700); }
+.entry-desc{ font-size:.87rem; color:var(--gray-800); line-height:1.55; }
+.entry-tags{ margin-top:7px; display:flex; flex-wrap:wrap; gap:5px; }
+.tag-pill{
+  font-size:.66rem; font-weight:600; text-transform:uppercase; letter-spacing:.03em;
+  border:1px solid var(--gray-300); color:var(--gray-600);
+  padding:2px 7px; border-radius:3px;
+}
+
+.project-card{
+  border:1px solid var(--gray-300); border-radius:6px;
+  margin-bottom:18px; overflow:hidden;
+  break-inside:avoid; page-break-inside:avoid;
+}
+.project-head{
+  background:var(--gray-100);
+  border-bottom:1px solid var(--gray-300);
+  padding:12px 16px;
+  display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+}
+.project-name{ font-family:var(--serif); font-size:1.02rem; font-weight:700; color:var(--black); }
+.project-org{ font-size:.78rem; color:var(--gray-600); font-weight:600; margin-top:2px; }
+.project-period{ font-size:.72rem; color:var(--gray-500); margin-top:2px; }
+.project-body{ padding:14px 16px; }
+.project-desc{ font-size:.87rem; color:var(--gray-800); line-height:1.6; margin-bottom:10px; }
+.highlights{ list-style:none; }
+.highlights li{
+  font-size:.83rem; color:var(--ink); line-height:1.55;
+  padding:4px 0 4px 15px; position:relative;
+  border-bottom:1px dotted var(--gray-200);
+}
+.highlights li:last-child{ border-bottom:none; }
+.highlights li::before{ content:"▸"; position:absolute; left:0; color:var(--gray-600); }
+.skills-row{ margin-top:10px; display:flex; flex-wrap:wrap; gap:5px; }
+.s-tag{
+  font-size:.68rem; font-weight:600; background:var(--gray-100);
+  border:1px solid var(--gray-200); color:var(--gray-700);
+  padding:2px 8px; border-radius:11px;
+}
+
+/* ---------- Sidebar widgets ---------- */
+.skill-group{ margin-bottom:13px; }
+.skill-group-title{ font-size:.72rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:var(--gray-700); margin-bottom:5px; }
+.skill-tags{ display:flex; flex-wrap:wrap; gap:4px; }
+.skill-tag{
+  font-size:.7rem; font-weight:600; padding:3px 8px; border-radius:3px;
+  border:1px solid var(--gray-300); color:var(--gray-700); background:var(--white);
+}
+.skill-tag.primary{ background:var(--black); color:var(--white); border-color:var(--black); }
+
+.edu-entry, .cert-entry{ margin-bottom:11px; }
+.edu-entry.low-emphasis{ opacity:.72; }
+.edu-degree, .cert-name{ font-size:.85rem; font-weight:700; color:var(--black); }
+.edu-org, .cert-org{ font-size:.78rem; color:var(--gray-700); }
+.edu-year, .cert-year{ font-size:.74rem; color:var(--gray-500); font-weight:600; }
+.badge-expired{
+  display:inline-block; margin-left:6px;
+  font-size:.62rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase;
+  background:var(--gray-200); color:var(--gray-800);
+  padding:1px 6px; border-radius:3px; vertical-align:middle;
+}
+
+.lang-entry{ margin-bottom:9px; }
+.lang-name-row{ display:flex; justify-content:space-between; font-size:.83rem; font-weight:700; color:var(--black); }
+.lang-level{ font-size:.72rem; color:var(--gray-500); font-weight:400; }
+.lang-dots{ letter-spacing:2px; color:var(--gray-700); font-size:.8rem; margin-top:2px; }
+.lang-dots .off{ color:var(--gray-300); }
+
+.service-list{ list-style:none; }
+.service-list li{
+  font-size:.83rem; color:var(--gray-800); padding:2px 0 2px 15px; position:relative;
+}
+.service-list li::before{ content:"▸"; color:var(--gray-600); position:absolute; left:0; }
+
+/* ---------- Footer ---------- */
+footer.cv-footer{
+  border-top:1px solid var(--gray-200);
+  margin:10px 20px 26px;
+  padding-top:10px;
+  display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px;
+  font-size:.7rem; color:var(--gray-500);
+}
+
+#print-note{
+  font-size:.78rem; color:var(--gray-700);
+  padding:8px 20px 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:720px){
+  #cv-layout{ grid-template-columns:1fr; }
+  aside#sidebar{ border-right:none; border-bottom:1px solid var(--gray-200); padding-right:0; padding-bottom:10px; margin-bottom:10px; }
+}
+
+/* ---------- Print ---------- */
+@media print{
+  #toolbar{ display:none !important; }
+  body{ font-size:12px; }
+  a{ text-decoration:none; }
+  .print-only{ display:block; }
+  .entry, .project-card{ break-inside:avoid; page-break-inside:avoid; }
+  .section-title{ break-after:avoid; }
+  #cv-layout{ grid-template-columns:220px 1fr; }
+  @page{ margin:14mm; }
+}
+</style>
+</head>
+<body>
+
+<div id="toolbar">
+  <div class="tb-group">
+    <span class="tb-label" data-i18n="ui.lang">Language</span>
+    <div class="lang-switch">
+      <button class="btn" data-action="set-lang" data-lang="en">EN</button>
+      <button class="btn" data-action="set-lang" data-lang="de">DE</button>
+    </div>
+  </div>
+  <div class="sep"></div>
+  <div class="tb-group">
+    <span class="tb-label" data-i18n="ui.sectionsLabel">Sections</span>
+    <div id="toolbar-sections"></div>
+  </div>
+  <div class="sep"></div>
+  <div class="tb-group">
+    <span class="tb-label" data-i18n="ui.focusLabel">Focus areas</span>
+    <div id="toolbar-tags"></div>
+  </div>
+  <div class="sep"></div>
+  <div class="tb-group">
+    <button class="btn" data-action="reset" data-i18n="ui.resetFilters">Reset</button>
+    <button class="btn btn-primary" data-action="print" data-i18n="ui.downloadPdf">Download PDF</button>
+  </div>
+</div>
+
+<div class="page">
+  <header class="cv-header">
+    <h1>Christian Kindler</h1>
+    <div class="tagline" data-i18n="meta.tagline"></div>
+    <div class="contact-row" id="contact-row"></div>
+  </header>
+
+  <div id="print-note" class="print-only"></div>
+
+  <div id="cv-layout">
+    <aside id="sidebar"></aside>
+    <main id="main-column"></main>
+  </div>
+
+  <footer class="cv-footer">
+    <span data-i18n="ui.footerTagline">Curriculum Vitae — machine-readable, recruiter-filterable</span>
+    <span id="footer-links"></span>
+  </footer>
+</div>
+
+<script type="application/json" id="cv-data">
+{
+  "meta": {
+    "name": "Christian Kindler",
+    "tagline": { "en": "Senior Consultant · Full-Stack Data Scientist · Software Engineer", "de": "Senior Consultant · Full-Stack Data Scientist · Software Engineer" },
+    "location": { "en": "Winterthur / Zürich, Switzerland", "de": "Winterthur / Zürich, Schweiz" },
+    "email": "ch9.ki7@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/christiankindler/",
+    "github": "https://github.com/KIC"
+  },
+  "ui": {
+    "lang": { "en": "Language", "de": "Sprache" },
+    "sectionsLabel": { "en": "Sections", "de": "Abschnitte" },
+    "focusLabel": { "en": "Focus areas", "de": "Schwerpunkte" },
+    "resetFilters": { "en": "Reset", "de": "Zurücksetzen" },
+    "downloadPdf": { "en": "Download PDF", "de": "Als PDF herunterladen" },
+    "footerTagline": { "en": "Curriculum Vitae — machine-readable, recruiter-filterable", "de": "Curriculum Vitae — maschinenlesbar, filterbar für Recruiter" },
+    "present": { "en": "Present", "de": "Heute" },
+    "printNotePrefix": { "en": "This PDF reflects the sections and focus areas selected above:", "de": "Dieses PDF enthält die oben ausgewählten Abschnitte und Schwerpunkte:" },
+    "printNoteAll": { "en": "all sections shown, no focus filter applied.", "de": "alle Abschnitte werden angezeigt, kein Schwerpunktfilter aktiv." },
+    "sectionNames": {
+      "summary": { "en": "Profile", "de": "Profil" },
+      "experience": { "en": "Experience", "de": "Berufserfahrung" },
+      "projects": { "en": "Projects", "de": "Projekte" },
+      "skills": { "en": "Skills", "de": "Kompetenzen" },
+      "education": { "en": "Education", "de": "Ausbildung" },
+      "certifications": { "en": "Certifications", "de": "Zertifizierungen" },
+      "languages": { "en": "Languages", "de": "Sprachen" },
+      "services": { "en": "Services", "de": "Leistungen" }
+    },
+    "tagLabels": {
+      "banking-platforms": { "en": "Banking Platforms", "de": "Banking-Plattformen" },
+      "avaloq": { "en": "Avaloq", "de": "Avaloq" },
+      "quant-finance": { "en": "Quant Finance", "de": "Quant Finance" },
+      "data-engineering": { "en": "Data Engineering", "de": "Data Engineering" },
+      "ai-ml": { "en": "AI / ML", "de": "KI / ML" },
+      "fintech": { "en": "FinTech", "de": "FinTech" },
+      "sme-industry": { "en": "Beyond Banking / SME", "de": "Über Banking hinaus / KMU" },
+      "ocr": { "en": "OCR", "de": "OCR" },
+      "backend": { "en": "Backend", "de": "Backend" },
+      "risk": { "en": "Risk", "de": "Risiko" },
+      "leadership": { "en": "Leadership", "de": "Führung" }
+    }
+  },
+  "summary": {
+    "en": "From cabinetmaking apprentice to bank back-office clerk, banking-IT consultant, startup co-founder, and now AI & automation engineer — a 25+ year career built on the same instinct: dive into an unfamiliar domain, take apart what looks “unsolvable,” and ship a working answer. Today that means Avaloq core banking, quantitative finance, and AI-driven automation (LLMs, computer vision, OCR), with a track record spanning 30+ projects for banks, fintechs, and industrial SMEs across Switzerland, Austria, and Liechtenstein.",
+    "de": "Vom Schreinerlehrling über die Tätigkeit im Bank-Backoffice, Banking-IT-Consulting und die Mitgründung eines Startups bis zum heutigen KI- und Automatisierungsingenieur — eine über 25-jährige Laufbahn mit demselben roten Faden: sich in ein unbekanntes Fachgebiet einarbeiten, das vermeintlich „Unlösbare“ zerlegen und eine funktionierende Lösung liefern. Heute bedeutet das Avaloq-Kernbankensysteme, quantitative Finance und KI-gestützte Automatisierung (LLMs, Computer Vision, OCR) — mit über 30 Projekten für Banken, FinTechs und industrielle KMU in der Schweiz, Österreich und Liechtenstein."
+  },
+  "skillGroups": [
+    {
+      "id": "ai-ml",
+      "label": { "en": "AI / Machine Learning", "de": "KI / Machine Learning" },
+      "skills": [
+        { "name": "Python", "primary": true },
+        { "name": "LLMs / RAG", "primary": true },
+        { "name": "YOLO / Computer Vision", "primary": false },
+        { "name": "OCR", "primary": false },
+        { "name": "Transfer Learning", "primary": false },
+        { "name": "NLP", "primary": false },
+        { "name": "Text Embeddings", "primary": false },
+        { "name": "Prompt Engineering", "primary": false }
+      ]
+    },
+    {
+      "id": "data-engineering",
+      "label": { "en": "Data Engineering", "de": "Data Engineering" },
+      "skills": [
+        { "name": "Apache Airflow", "primary": true },
+        { "name": "SQL / PL-SQL", "primary": true },
+        { "name": "Oracle DB", "primary": false },
+        { "name": "PostgreSQL", "primary": false },
+        { "name": "Jupyter", "primary": false },
+        { "name": "Tableau", "primary": false },
+        { "name": "Data Warehousing", "primary": false }
+      ]
+    },
+    {
+      "id": "development",
+      "label": { "en": "Development", "de": "Entwicklung" },
+      "skills": [
+        { "name": "Java", "primary": true },
+        { "name": "Full Stack", "primary": true },
+        { "name": "C# / .NET", "primary": false },
+        { "name": "Groovy / Scala", "primary": false },
+        { "name": "HTML / CSS / JS", "primary": false },
+        { "name": "React", "primary": false },
+        { "name": "Spring / Akka", "primary": false },
+        { "name": "Perl / Bash", "primary": false }
+      ]
+    },
+    {
+      "id": "banking-platforms",
+      "label": { "en": "Banking Platforms", "de": "Banking-Plattformen" },
+      "skills": [
+        { "name": "Avaloq", "primary": true },
+        { "name": "GEOS", "primary": true },
+        { "name": "Kondor+", "primary": false },
+        { "name": "Murex", "primary": false },
+        { "name": "ARTS", "primary": false },
+        { "name": "Mambu", "primary": false },
+        { "name": "SWIFT", "primary": false }
+      ]
+    },
+    {
+      "id": "quant-finance",
+      "label": { "en": "Quant Finance", "de": "Quant Finance" },
+      "skills": [
+        { "name": "OTC Derivatives", "primary": false },
+        { "name": "Portfolio Optimization", "primary": false },
+        { "name": "Risk Management", "primary": false },
+        { "name": "CVaR / VaR", "primary": false }
+      ]
+    },
+    {
+      "id": "additional",
+      "label": { "en": "Additional Tools & Frameworks", "de": "Weitere Tools & Frameworks" },
+      "skills": [
+        { "name": "MongoDB", "primary": false },
+        { "name": "DB2", "primary": false },
+        { "name": "Cassandra", "primary": false },
+        { "name": "Kafka", "primary": false },
+        { "name": "Active-MQ", "primary": false },
+        { "name": "Keras", "primary": false },
+        { "name": "TensorFlow", "primary": false },
+        { "name": "PyTorch", "primary": false },
+        { "name": "R", "primary": false }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "bait-consult",
+      "role": { "en": "Self-Employed Senior Consultant", "de": "Selbstständiger Senior Consultant" },
+      "org": "BAIT Consult AG",
+      "location": { "en": "Zug, Switzerland", "de": "Zug, Schweiz" },
+      "start": "2010-01", "end": null,
+      "periodLabel": { "en": "Jan 2010 – Present (16+ yrs)", "de": "Jan 2010 – Heute (16+ Jahre)" },
+      "tags": ["banking-platforms", "leadership", "avaloq"],
+      "description": { "en": "Independent banking-IT consultant with deep expertise across Avaloq, GEOS, Kondor+, Murex, and ARTS. Currently active in RAG- and LLM-based banking automation.", "de": "Unabhängiger Banking-IT-Consultant mit fundierter Expertise in Avaloq, GEOS, Kondor+, Murex und ARTS. Aktuell im Bereich RAG- und LLM-basierter Banking-Automatisierung tätig." }
+    },
+    {
+      "id": "atlanto",
+      "role": { "en": "Full-Stack / Backend Developer — Accounting Automation (AI & OCR)", "de": "Full-Stack- / Backend-Entwickler — Buchhaltungsautomatisierung (KI & OCR)" },
+      "org": "Atlanto AG · Freelance",
+      "location": { "en": "Switzerland / Remote", "de": "Schweiz / Remote" },
+      "start": "2024-03", "end": "2026-02",
+      "periodLabel": { "en": "Mar 2024 – Feb 2026 (2 yrs)", "de": "Mär 2024 – Feb 2026 (2 Jahre)" },
+      "tags": ["ai-ml", "data-engineering", "sme-industry", "ocr"],
+      "description": { "en": "Built the complete AI backend for Swiss fiduciary accounting software: YOLO models for QR-code and receipt extraction, an OCR → LLM pipeline, and text embeddings for automatic account classification — reaching over 80% automation.", "de": "Vollständiges KI-Backend für eine Schweizer Treuhand-Buchhaltungssoftware entwickelt: YOLO-Modelle zur QR-Code- und Belegextraktion, eine OCR-→-LLM-Pipeline sowie Text-Embeddings zur automatischen Kontenklassifikation — über 80% Automatisierungsgrad erreicht." }
+    },
+    {
+      "id": "valdon-mesh",
+      "role": { "en": "Full-Stack Data Scientist", "de": "Full-Stack Data Scientist" },
+      "org": "Valdon Mesh GmbH · Freelance",
+      "location": { "en": "Switzerland / Remote", "de": "Schweiz / Remote" },
+      "start": "2018-10", "end": "2024-01",
+      "periodLabel": { "en": "Oct 2018 – Jan 2024 (5y 4m)", "de": "Okt 2018 – Jan 2024 (5 J. 4 M.)" },
+      "tags": ["data-engineering", "ai-ml", "fintech"],
+      "description": { "en": "B2B lending risk analytics, data warehouse design, Apache Airflow ETL pipelines, and an Oracle → Mambu core banking migration.", "de": "Risikoanalysen für B2B-Kreditvergabe, Data-Warehouse-Design, Apache-Airflow-ETL-Pipelines und eine Kernbanken-Migration von Oracle zu Mambu." }
+    },
+    {
+      "id": "mindbusters",
+      "role": { "en": "CIO (Startup Phase) & Co-Founder", "de": "CIO (Startup-Phase) & Mitgründer" },
+      "org": "mindbusters.com",
+      "location": { "en": "", "de": "" },
+      "start": "2013-01", "end": "2022-11",
+      "periodLabel": { "en": "Jan 2013 – Nov 2022 (9y 11m)", "de": "Jan 2013 – Nov 2022 (9 J. 11 M.)" },
+      "tags": ["leadership"],
+      "description": { "en": "Full technical leadership of a startup end-to-end: product development, operations, HR, and administration.", "de": "Vollständige technische Leitung eines Startups: Produktentwicklung, Betrieb, Personal und Administration." }
+    },
+    {
+      "id": "swissquant-po",
+      "role": { "en": "Product Owner / Senior Quant Developer", "de": "Product Owner / Senior Quant Developer" },
+      "org": "swissQuant Group AG",
+      "location": { "en": "Zürich, Switzerland", "de": "Zürich, Schweiz" },
+      "start": "2017-10", "end": "2018-09",
+      "periodLabel": { "en": "Oct 2017 – Sep 2018 (1 yr)", "de": "Okt 2017 – Sep 2018 (1 Jahr)" },
+      "tags": ["quant-finance", "leadership", "banking-platforms"],
+      "description": { "en": "Product ownership across 30+ banking projects in 3 countries, spanning investment banking, wealth advisory, and OTC derivatives.", "de": "Product Ownership für über 30 Bankprojekte in 3 Ländern — Investment Banking, Wealth Advisory und OTC-Derivate." }
+    },
+    {
+      "id": "swissquant-quant",
+      "role": { "en": "Quant Engineer — Portfolio Optimization & Risk", "de": "Quant Engineer — Portfoliooptimierung & Risiko" },
+      "org": "swissQuant Group AG",
+      "location": { "en": "Zürich, Switzerland", "de": "Zürich, Schweiz" },
+      "start": "2015-08", "end": "2017-10",
+      "periodLabel": { "en": "Aug 2015 – Oct 2017 (2y 3m)", "de": "Aug 2015 – Okt 2017 (2 J. 3 M.)" },
+      "tags": ["quant-finance", "avaloq"],
+      "description": { "en": "Built a Markowitz portfolio optimizer with Avaloq integration, CVaR stress-testing, and goal-based lifecycle investing modules.", "de": "Markowitz-Portfoliooptimierer mit Avaloq-Integration, CVaR-Stresstests und zielbasierten Lifecycle-Investing-Modulen entwickelt." }
+    },
+    {
+      "id": "consultit",
+      "role": { "en": "Senior IT Consultant — Banking Software", "de": "Senior IT Consultant — Banking-Software" },
+      "org": "Consult.IT",
+      "location": { "en": "Vienna · St. Gallen · Lugano · Zürich", "de": "Wien · St. Gallen · Lugano · Zürich" },
+      "start": "2005-01", "end": "2010-01",
+      "periodLabel": { "en": "2005 – Jan 2010 (5+ yrs)", "de": "2005 – Jan 2010 (5+ Jahre)" },
+      "tags": ["banking-platforms"],
+      "description": { "en": "Business analysis and test management for GEOS, Avaloq, Murex, and ARTS at Swiss and Austrian banks.", "de": "Business-Analyse und Testmanagement für GEOS, Avaloq, Murex und ARTS bei Schweizer und österreichischen Banken." }
+    },
+    {
+      "id": "raiffeisen-ch",
+      "role": { "en": "Avaloq Consultant — Treasury & OTC Derivatives", "de": "Avaloq Consultant — Treasury & OTC-Derivate" },
+      "org": "Raiffeisen Switzerland",
+      "location": { "en": "", "de": "" },
+      "start": "2005-01", "end": "2009-12",
+      "periodLabel": { "en": "2005 – 2009 (4 yrs)", "de": "2005 – 2009 (4 Jahre)" },
+      "tags": ["avaloq", "quant-finance", "banking-platforms"],
+      "description": { "en": "Implemented IRS, FX, FX options, and limit/risk management in Avaloq.", "de": "Umsetzung von IRS, FX, FX-Optionen sowie Limiten-/Risikomanagement in Avaloq." }
+    },
+    {
+      "id": "roe",
+      "role": { "en": "Project Manager", "de": "Projektleiter" },
+      "org": "RO+e — Raiffeisen Organisationsberatung Entwicklung mbH",
+      "location": { "en": "Vienna", "de": "Wien" },
+      "start": "2002-01", "end": "2005-01",
+      "periodLabel": { "en": "2002 – 2005 (3 yrs)", "de": "2002 – 2005 (3 Jahre)" },
+      "tags": ["leadership"],
+      "description": { "en": "Responsible for business requirements, concepts, and test cases, plus planning, staffing, and controlling of IT projects within the Raiffeisen Group.", "de": "Verantwortlich für Fachanforderungen, Konzepte und Testfälle sowie Planung, Staffing und Controlling von IT-Projekten innerhalb der Raiffeisen-Gruppe." }
+    },
+    {
+      "id": "rlb-vorarlberg",
+      "role": { "en": "GEOS Application Management", "de": "GEOS Applikationsmanagement" },
+      "org": "Raiffeisen Landesbank Vorarlberg",
+      "location": { "en": "", "de": "" },
+      "start": "2000-01", "end": "2002-01",
+      "periodLabel": { "en": "2000 – 2002 (2 yrs)", "de": "2000 – 2002 (2 Jahre)" },
+      "tags": ["banking-platforms"],
+      "description": { "en": "Management reporting: querying, aggregating, and visualising data for investment-banking services.", "de": "Management-Reporting: Abfrage, Aggregation und Visualisierung von Daten für Investment-Banking-Dienstleistungen." }
+    }
+  ],
+  "projects": [
+    {
+      "id": "vektor",
+      "title": { "en": "Vektor — Fiduciary Accounting Automation Platform", "de": "Vektor — Automatisierungsplattform für die Treuhandbuchhaltung" },
+      "org": "Atlanto AG (via BAIT Consult AG)",
+      "start": "2024-03", "end": "2026-02",
+      "periodLabel": { "en": "March 2024 – February 2026 (2 years)", "de": "März 2024 – Februar 2026 (2 Jahre)" },
+      "tags": ["ai-ml", "ocr", "fintech", "backend", "sme-industry"],
+      "description": { "en": "End-to-end design and development of an AI-powered backend that automates accounting for Swiss fiduciaries. The platform ingests financial documents — receipts, invoices, QR-bills — and generates correct accounting entries automatically, reaching a fully automated processing rate of over 80%.", "de": "Konzeption und Entwicklung eines KI-gestützten Backends zur Automatisierung der Buchhaltung für Schweizer Treuhandunternehmen. Die Plattform verarbeitet Finanzdokumente — Belege, Rechnungen, QR-Rechnungen — und erstellt automatisch korrekte Buchungssätze, mit einer vollautomatisierten Verarbeitungsquote von über 80%." },
+      "highlights": [
+        { "en": "Custom YOLO models: trained object-detection models for QR-code extraction on Swiss QR-invoices and for receipt segmentation ahead of OCR.", "de": "Eigene YOLO-Modelle: trainierte Objekterkennungsmodelle zur QR-Code-Extraktion auf Schweizer QR-Rechnungen sowie zur Belegsegmentierung vor dem OCR-Schritt." },
+        { "en": "Multi-stage extraction pipeline: OCR → HTML table reconstruction → LLM prompt engineering to extract structured booking data from unstructured documents.", "de": "Mehrstufige Extraktions-Pipeline: OCR → HTML-Tabellenrekonstruktion → LLM-Prompt-Engineering zur Extraktion strukturierter Buchungsdaten aus unstrukturierten Dokumenten." },
+        { "en": "Semantic account classification: text embeddings matching accounts based on historical bookings — context-aware, self-learning classification.", "de": "Semantische Kontenklassifikation: Text-Embeddings zur Kontenzuordnung basierend auf historischen Buchungen — kontextsensitiv und selbstlernend." },
+        { "en": "Result: over 80% automation of manual data entry, significantly reducing workload for Swiss SMEs and fiduciaries.", "de": "Ergebnis: über 80% Automatisierung der manuellen Dateneingabe — deutliche Entlastung für Schweizer KMU und Treuhänder." }
+      ],
+      "skills": ["Python", "YOLO", "OCR", "LLM / RAG", "Prompt Engineering", "Text Embeddings", "Transfer Learning", "Data Engineering", "Computer Vision"]
+    },
+    {
+      "id": "bob-finance",
+      "title": { "en": "Bob Finance — Installment Processing & Data Platform", "de": "Bob Finance — Ratenverarbeitung & Datenplattform" },
+      "org": "Bob Finance AG · Valdon Mesh GmbH",
+      "start": "2021-01", "end": "2024-01",
+      "periodLabel": { "en": "January 2021 – January 2024 (3 years)", "de": "Januar 2021 – Januar 2024 (3 Jahre)" },
+      "tags": ["data-engineering", "fintech"],
+      "description": { "en": "Designed and implemented a scalable monthly installment-processing pipeline for Bob Finance, a Swiss consumer-lending provider, and led a major core-banking platform migration.", "de": "Entwurf und Umsetzung einer skalierbaren monatlichen Ratenverarbeitungs-Pipeline für Bob Finance, einen Schweizer Konsumkreditanbieter, sowie Leitung einer umfangreichen Kernbanken-Migration." },
+      "highlights": [
+        { "en": "Payment pipeline: SFTP-based ingestion of high-volume payment data, streamed into the core bookkeeping system with full reconciliation.", "de": "Zahlungs-Pipeline: SFTP-basierte Erfassung grosser Zahlungsvolumen, mit vollständigem Abgleich in das Kern-Buchhaltungssystem gestreamt." },
+        { "en": "Data warehouse: designed and built a lightweight warehouse for analytics and reporting.", "de": "Data Warehouse: Konzeption und Aufbau eines schlanken Warehouses für Analytics und Reporting." },
+        { "en": "Airflow automation: multiple Apache Airflow DAGs for cross-system data integration and automated Excel reporting to internal and external stakeholders.", "de": "Airflow-Automatisierung: mehrere Apache-Airflow-DAGs für systemübergreifende Datenintegration und automatisiertes Excel-Reporting für interne und externe Stakeholder." },
+        { "en": "Oracle → Mambu migration: led the full legacy data migration, ensuring data integrity and a zero-disruption go-live.", "de": "Migration Oracle → Mambu: Leitung der vollständigen Altdatenmigration mit gesicherter Datenintegrität und störungsfreiem Go-live." }
+      ],
+      "skills": ["Python", "Apache Airflow", "Jupyter", "Oracle DB", "Mambu", "C#", "SFTP / ETL", "Microsoft Excel"]
+    },
+    {
+      "id": "creditshelf",
+      "title": { "en": "Creditshelf — B2B Lending Risk Analytics Platform", "de": "Creditshelf — Risikoanalyse-Plattform für B2B-Kreditvergabe" },
+      "org": "Creditshelf AG · Valdon Mesh GmbH",
+      "start": "2018-10", "end": "2020-12",
+      "periodLabel": { "en": "October 2018 – December 2020 (2 years 3 months)", "de": "Oktober 2018 – Dezember 2020 (2 Jahre 3 Monate)" },
+      "tags": ["data-engineering", "fintech", "risk", "sme-industry"],
+      "description": { "en": "Built a working-capital assessment and risk-analytics platform for a B2B lending marketplace, enabling automated credit decisions and transparent portfolio monitoring for external capital providers — supporting SME borrowers.", "de": "Aufbau einer Working-Capital-Bewertungs- und Risikoanalyse-Plattform für einen B2B-Kreditmarktplatz — mit automatisierten Kreditentscheiden und transparentem Portfolio-Monitoring für externe Kapitalgeber, zugunsten von KMU-Kreditnehmern." },
+      "highlights": [
+        { "en": "Risk assessment tool (Java): extracts financial data from balance-sheet PDFs and computes 100+ risk metrics, presented via a traffic-light scoring system.", "de": "Risikobewertungstool (Java): extrahiert Finanzdaten aus Bilanz-PDFs und berechnet über 100 Risikokennzahlen, dargestellt über ein Ampel-Scoring." },
+        { "en": "Tableau dashboard: automated partner loan-portfolio monitoring providing real-time transparency for capital providers.", "de": "Tableau-Dashboard: automatisiertes Monitoring des Partner-Kreditportfolios mit Echtzeit-Transparenz für Kapitalgeber." },
+        { "en": "Graph data model: mapped company–individual–location relationships to identify ownership structures and risk cycles.", "de": "Graph-Datenmodell: Abbildung von Unternehmens-Personen-Standort-Beziehungen zur Identifikation von Eigentümerstrukturen und Risikokreisen." },
+        { "en": "Production deployment: client-deduplication component successfully deployed across heterogeneous data sources.", "de": "Produktivbetrieb: Client-Deduplizierungskomponente erfolgreich über heterogene Datenquellen hinweg im Einsatz." }
+      ],
+      "skills": ["Java", "Tableau", "Graph Modeling", "PDF Extraction", "Risk Metrics", "Python"]
+    },
+    {
+      "id": "swissquant-portfolio",
+      "title": { "en": "Quantitative Portfolio Optimization & Goal-Based Investing", "de": "Quantitative Portfoliooptimierung & zielbasiertes Investieren" },
+      "org": "swissQuant Group AG / Private Wealth Technologies",
+      "start": "2015-08", "end": "2018-09",
+      "periodLabel": { "en": "August 2015 – September 2018 (3+ years)", "de": "August 2015 – September 2018 (3+ Jahre)" },
+      "tags": ["quant-finance", "avaloq"],
+      "description": { "en": "Developed a custom Markowitz-based portfolio-optimization engine deeply integrated with the Avaloq core-banking platform, bridging quantitative analysis with personalised wealth management.", "de": "Entwicklung einer massgeschneiderten Markowitz-basierten Portfoliooptimierungs-Engine mit tiefer Integration in die Avaloq-Kernbankenplattform — verbindet quantitative Analyse mit personalisiertem Wealth Management." },
+      "highlights": [
+        { "en": "Optimization engine: custom optimizer with complex constraint handling for thematic and ESG-aligned investing strategies.", "de": "Optimierungs-Engine: massgeschneiderter Optimierer mit komplexer Constraint-Verarbeitung für thematische und ESG-orientierte Anlagestrategien." },
+        { "en": "Risk & performance analytics: real-time historical stress-testing with CVaR, VaR, and annual performance simulation modules.", "de": "Risiko- & Performance-Analytics: historische Echtzeit-Stresstests mit CVaR-, VaR- und Jahresperformance-Simulationsmodulen." },
+        { "en": "Predictive modeling: Student-t distribution models for performance projections and scenario analysis.", "de": "Predictive Modeling: Student-t-Verteilungsmodelle für Performance-Projektionen und Szenarioanalysen." },
+        { "en": "Goal-based lifecycle optimizer: dynamic investment-strategy fitting for long-term milestones such as retirement or property purchase.", "de": "Zielbasierter Lifecycle-Optimierer: dynamische Anlagestrategie-Anpassung für langfristige Ziele wie Pensionierung oder Immobilienerwerb." }
+      ],
+      "skills": ["Java", "Avaloq", "Quantitative Finance", "Portfolio Theory", "CVaR / VaR", "Linear Algebra", "Risk Management"]
+    },
+    {
+      "id": "danfoss",
+      "title": { "en": "Danfoss BOM Optimizer", "de": "Danfoss BOM-Optimierer" },
+      "org": "Danfoss A/S · Valdon Mesh GmbH",
+      "start": "2021-02", "end": "2021-04",
+      "periodLabel": { "en": "February 2021 – April 2021 (3 months)", "de": "Februar 2021 – April 2021 (3 Monate)" },
+      "tags": ["data-engineering", "sme-industry"],
+      "description": { "en": "Built a Python tool to consolidate and analyse heterogeneous Bill-of-Materials data from multiple international suppliers, enabling cost-optimised procurement decisions for an industrial manufacturer — outside the banking sector.", "de": "Python-Tool zur Konsolidierung und Analyse heterogener Stücklisten (BOM) mehrerer internationaler Lieferanten entwickelt — ermöglichte kostenoptimierte Beschaffungsentscheidungen für einen Industriehersteller ausserhalb des Bankensektors." },
+      "highlights": [
+        { "en": "Data normalisation: resolved inconsistent naming and descriptions across suppliers from different countries.", "de": "Datennormalisierung: Bereinigung uneinheitlicher Bezeichnungen und Beschreibungen über Lieferanten aus verschiedenen Ländern hinweg." },
+        { "en": "Cost optimisation: identified the most cost-effective components across heterogeneous sources.", "de": "Kostenoptimierung: Identifikation der kosteneffizientesten Komponenten über heterogene Datenquellen hinweg." },
+        { "en": "Recognition: featured in Danfoss's internal news for the business impact delivered.", "de": "Anerkennung: aufgrund der erzielten Wirkung in den internen Danfoss-News vorgestellt." }
+      ],
+      "skills": ["Python", "Data Normalisation", "Microsoft Excel", "BOM Analysis"]
+    },
+    {
+      "id": "banking-treasury",
+      "title": { "en": "Banking Consultant — Treasury & Securities Processing", "de": "Banking Consultant — Treasury & Wertschriftenabwicklung" },
+      "org": "Multiple Swiss & Austrian Financial Institutions",
+      "start": "2000-03", "end": "2012-06",
+      "periodLabel": { "en": "March 2000 – June 2012 (12+ years)", "de": "März 2000 – Juni 2012 (12+ Jahre)" },
+      "tags": ["banking-platforms", "avaloq"],
+      "description": { "en": "Led and contributed to a broad range of banking-platform transformation projects across Swiss and Austrian financial institutions, covering treasury, securities processing, and back-office systems — Avaloq, GEOS, SWIFT, and Kondor+.", "de": "Leitung und Mitwirkung bei zahlreichen Transformationsprojekten für Banking-Plattformen bei Schweizer und österreichischen Finanzinstituten — Treasury, Wertschriftenabwicklung und Backoffice-Systeme wie Avaloq, GEOS, SWIFT und Kondor+." },
+      "highlights": [
+        { "en": "Treasury & derivatives: OTC IRS, FX, FX options, bonds, stocks, and warrants — full lifecycle from requirements to production.", "de": "Treasury & Derivate: OTC-IRS, FX, FX-Optionen, Anleihen, Aktien und Warrants — vollständiger Lifecycle von der Anforderung bis zur Produktion." },
+        { "en": "Platform expertise: Avaloq implementations, GEOS securities management, SWIFT / Kondor+ interface development.", "de": "Plattform-Expertise: Avaloq-Implementierungen, GEOS-Wertschriftenverwaltung, SWIFT-/Kondor+-Schnittstellenentwicklung." },
+        { "en": "Technical delivery: interface development, automated testing, data migration, and process modelling.", "de": "Technische Umsetzung: Schnittstellenentwicklung, automatisiertes Testen, Datenmigration und Prozessmodellierung." },
+        { "en": "Key clients: Raiffeisen Switzerland, Raiffeisen Landesbank Vorarlberg, RO+e GmbH, and several Swiss cantonal banks.", "de": "Wichtige Kunden: Raiffeisen Schweiz, Raiffeisen Landesbank Vorarlberg, RO+e GmbH sowie mehrere Schweizer Kantonalbanken." }
+      ],
+      "skills": ["Avaloq", "GEOS", "SWIFT", "Kondor+", "OTC Derivatives", "Oracle DB", "Business Analysis", "Test Management"]
+    }
+  ],
+  "education": [
+    { "degree": { "en": "MBA — Entrepreneurship", "de": "MBA — Entrepreneurship" }, "org": { "en": "PEF Privatuniversität für Management, Vienna", "de": "PEF Privatuniversität für Management, Wien" }, "yearLabel": "2001 – 2004", "lowEmphasis": false },
+    { "degree": { "en": "Matura (Higher School Certificate)", "de": "Matura (Berufsmatura)" }, "org": { "en": "Berufsmittelschule Liechtenstein, Vaduz", "de": "Berufsmittelschule Liechtenstein, Vaduz" }, "yearLabel": "2000 – 2001", "lowEmphasis": false },
+    { "degree": { "en": "Apprenticeship — Cabinetmaker", "de": "Lehre — Schreiner" }, "org": { "en": "Gewerbliche Berufsschule, Dornbirn (AT)", "de": "Gewerbliche Berufsschule, Dornbirn (AT)" }, "yearLabel": "1993 – 1996", "lowEmphasis": true }
+  ],
+  "certifications": [
+    { "name": { "en": "Professional Scrum Product Owner I (PSPO I)", "de": "Professional Scrum Product Owner I (PSPO I)" }, "org": "Scrum.org", "dateLabel": "Jun 2018", "status": "current" },
+    { "name": { "en": "Certified Avaloq Professional", "de": "Certified Avaloq Professional" }, "org": "Avaloq", "dateLabel": "Jan 2007", "status": "expired" },
+    { "name": { "en": "Project Management Advanced", "de": "Projektmanagement Advanced" }, "org": "FH Technikum Wien", "dateLabel": "Nov 2004", "status": "current" },
+    { "name": { "en": "Hacking Advanced", "de": "Hacking Advanced" }, "org": "HACKATTACK", "dateLabel": "Oct 2014", "status": "current" }
+  ],
+  "languages": [
+    { "name": { "en": "German", "de": "Deutsch" }, "level": { "en": "Native", "de": "Muttersprache" }, "value": 5 },
+    { "name": { "en": "English", "de": "Englisch" }, "level": { "en": "Professional / Fluent", "de": "Verhandlungssicher" }, "value": 4 },
+    { "name": { "en": "Spanish", "de": "Spanisch" }, "level": { "en": "Good working knowledge", "de": "Gute Kenntnisse" }, "value": 3 }
+  ],
+  "services": [
+    { "en": "Banking & IT Consulting", "de": "Banking- & IT-Consulting" },
+    { "en": "Asset Management Advisory", "de": "Asset-Management-Beratung" },
+    { "en": "Business Analytics", "de": "Business Analytics" },
+    { "en": "IT Architecture", "de": "IT-Architektur" },
+    { "en": "App Development", "de": "App-Entwicklung" },
+    { "en": "Technical Writing", "de": "Technisches Schreiben" }
+  ]
+}
+</script>
+
+<!--
+  Data-source note (not shown to visitors): job history/dates above follow the most recently
+  maintained CV export. An older LinkedIn export (2023) has slightly different dates for
+  "mindbusters" (04/2014–07/2015) and merges the two swissQuant roles into one continuous
+  "Product Owner, 07/2015–09/2018" — kept for reference in case Christian wants to reconcile.
+-->
+
+<script>
+(function(){
+  var DATA = JSON.parse(document.getElementById('cv-data').textContent);
+
+  var DEFAULT_STATE = {
+    lang: 'en',
+    sections: { summary:true, experience:true, projects:true, skills:true, education:true, certifications:true, languages:true, services:true },
+    tags: []
+  };
+
+  function loadState(){
+    try{
+      var raw = localStorage.getItem('cv-state');
+      if(!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      var parsed = JSON.parse(raw);
+      var s = JSON.parse(JSON.stringify(DEFAULT_STATE));
+      if(parsed.lang === 'en' || parsed.lang === 'de') s.lang = parsed.lang;
+      if(parsed.sections) Object.keys(s.sections).forEach(function(k){
+        if(typeof parsed.sections[k] === 'boolean') s.sections[k] = parsed.sections[k];
+      });
+      if(Array.isArray(parsed.tags)) s.tags = parsed.tags.filter(function(t){ return typeof t === 'string'; });
+      return s;
+    }catch(e){
+      return JSON.parse(JSON.stringify(DEFAULT_STATE));
+    }
+  }
+
+  var state = loadState();
+
+  function saveState(){
+    try{ localStorage.setItem('cv-state', JSON.stringify(state)); }catch(e){}
+  }
+
+  function t(field){
+    if(field == null) return '';
+    if(typeof field === 'string') return field;
+    return field[state.lang] != null ? field[state.lang] : (field.en || '');
+  }
+
+  function esc(str){
+    return String(str == null ? '' : str)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+  // Content in CV_DATA is authored trusted HTML-safe text (entities already used where needed);
+  // esc() is applied only to values that are not meant to carry markup (e.g. skill names).
+
+  function usedTags(){
+    var set = {};
+    DATA.experience.concat(DATA.projects).forEach(function(item){
+      (item.tags || []).forEach(function(tg){ set[tg] = true; });
+    });
+    return Object.keys(DATA.ui.tagLabels).filter(function(tg){ return set[tg]; });
+  }
+
+  function matchesTags(item){
+    if(state.tags.length === 0) return true;
+    return (item.tags || []).some(function(tg){ return state.tags.indexOf(tg) !== -1; });
+  }
+
+  // ---------- Toolbar ----------
+  function renderToolbar(){
+    document.getElementById('toolbar').querySelectorAll('[data-action="set-lang"]').forEach(function(btn){
+      btn.classList.toggle('active', btn.dataset.lang === state.lang);
+    });
+
+    var secWrap = document.getElementById('toolbar-sections');
+    secWrap.innerHTML = Object.keys(state.sections).map(function(key){
+      var label = esc(t(DATA.ui.sectionNames[key]));
+      var checked = state.sections[key] ? 'checked' : '';
+      return '<label class="checkline"><input type="checkbox" data-action="toggle-section" data-key="'+key+'" '+checked+'> '+label+'</label>';
+    }).join('');
+
+    var tagWrap = document.getElementById('toolbar-tags');
+    var tags = usedTags();
+    tagWrap.innerHTML = tags.map(function(tg){
+      var active = state.tags.indexOf(tg) !== -1 ? ' active' : '';
+      return '<button type="button" class="chip'+active+'" data-action="toggle-tag" data-tag="'+tg+'">'+esc(t(DATA.ui.tagLabels[tg]))+'</button>';
+    }).join('');
+
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var path = el.getAttribute('data-i18n').split('.');
+      var node = DATA;
+      path.forEach(function(p){ node = node ? node[p] : null; });
+      if(node) el.textContent = t(node);
+    });
+  }
+
+  // ---------- Header / contact / footer ----------
+  function renderHeaderBits(){
+    document.querySelector('[data-i18n="meta.tagline"]').textContent = t(DATA.meta.tagline);
+
+    var loc = esc(t(DATA.meta.location));
+    var email = esc(DATA.meta.email);
+    var li = DATA.meta.linkedin, gh = DATA.meta.github;
+    document.getElementById('contact-row').innerHTML =
+      '<span>' + loc + '</span>' +
+      '<a href="mailto:' + email + '">' + email + '</a>' +
+      '<a href="' + li + '" target="_blank" rel="noopener">linkedin.com/in/christiankindler</a>' +
+      '<a href="' + gh + '" target="_blank" rel="noopener">github.com/KIC</a>';
+
+    document.getElementById('footer-links').textContent =
+      'linkedin.com/in/christiankindler · github.com/KIC';
+  }
+
+  // ---------- Print note ----------
+  function renderPrintNote(){
+    var el = document.getElementById('print-note');
+    var activeTags = state.tags.map(function(tg){ return t(DATA.ui.tagLabels[tg]); });
+    var suffix = activeTags.length ? activeTags.join(', ') + '.' : t(DATA.ui.printNoteAll);
+    el.textContent = t(DATA.ui.printNotePrefix) + ' ' + suffix;
+  }
+
+  // ---------- Section builders ----------
+  function sectionTitle(key){
+    return '<h2 class="section-title">' + esc(t(DATA.ui.sectionNames[key])) + '</h2>';
+  }
+
+  function buildSkills(){
+    if(!state.sections.skills) return '';
+    var groups = DATA.skillGroups.map(function(g){
+      var tags = g.skills.map(function(s){
+        return '<span class="skill-tag'+(s.primary ? ' primary':'')+'">'+esc(s.name)+'</span>';
+      }).join('');
+      return '<div class="skill-group"><div class="skill-group-title">'+esc(t(g.label))+'</div><div class="skill-tags">'+tags+'</div></div>';
+    }).join('');
+    return '<section class="cv-section" data-section="skills">'+sectionTitle('skills')+groups+'</section>';
+  }
+
+  function buildEducation(){
+    if(!state.sections.education) return '';
+    var items = DATA.education.map(function(e){
+      return '<div class="edu-entry'+(e.lowEmphasis ? ' low-emphasis':'')+'">'+
+        '<div class="edu-degree">'+esc(t(e.degree))+'</div>'+
+        '<div class="edu-org">'+esc(t(e.org))+'</div>'+
+        '<div class="edu-year">'+esc(e.yearLabel)+'</div>'+
+      '</div>';
+    }).join('');
+    return '<section class="cv-section" data-section="education">'+sectionTitle('education')+items+'</section>';
+  }
+
+  function buildCertifications(){
+    if(!state.sections.certifications) return '';
+    var items = DATA.certifications.map(function(c){
+      var badge = c.status === 'expired'
+        ? '<span class="badge-expired">'+(state.lang==='de' ? 'Abgelaufen' : 'Expired')+'</span>'
+        : '';
+      return '<div class="cert-entry">'+
+        '<div class="cert-name">'+esc(t(c.name))+badge+'</div>'+
+        '<div class="cert-org">'+esc(c.org)+' · <span class="cert-year">'+esc(c.dateLabel)+'</span></div>'+
+      '</div>';
+    }).join('');
+    return '<section class="cv-section" data-section="certifications">'+sectionTitle('certifications')+items+'</section>';
+  }
+
+  function buildLanguages(){
+    if(!state.sections.languages) return '';
+    var items = DATA.languages.map(function(l){
+      var full = '●'.repeat(l.value);
+      var empty = '<span class="off">' + '●'.repeat(5 - l.value) + '</span>';
+      return '<div class="lang-entry">'+
+        '<div class="lang-name-row"><span>'+esc(t(l.name))+'</span><span class="lang-level">'+esc(t(l.level))+'</span></div>'+
+        '<div class="lang-dots">'+full+empty+'</div>'+
+      '</div>';
+    }).join('');
+    return '<section class="cv-section" data-section="languages">'+sectionTitle('languages')+items+'</section>';
+  }
+
+  function buildServices(){
+    if(!state.sections.services) return '';
+    var items = DATA.services.map(function(s){ return '<li>'+esc(t(s))+'</li>'; }).join('');
+    return '<section class="cv-section" data-section="services">'+sectionTitle('services')+'<ul class="service-list">'+items+'</ul></section>';
+  }
+
+  function buildSummary(){
+    if(!state.sections.summary) return '';
+    return '<section class="cv-section" data-section="summary">'+sectionTitle('summary')+'<p class="summary-text">'+t(DATA.summary)+'</p></section>';
+  }
+
+  function buildExperience(){
+    if(!state.sections.experience) return '';
+    var visible = DATA.experience.filter(matchesTags);
+    var items = visible.map(function(e){
+      var loc = t(e.location) ? ' · ' + esc(t(e.location)) : '';
+      var tagPills = (e.tags||[]).map(function(tg){ return '<span class="tag-pill">'+esc(t(DATA.ui.tagLabels[tg]))+'</span>'; }).join('');
+      return '<div class="entry">'+
+        '<div class="entry-title">'+t(e.role)+'</div>'+
+        '<div class="entry-org">'+esc(e.org)+'</div>'+
+        '<div class="entry-meta"><span class="period">'+esc(t(e.periodLabel))+'</span>'+loc+'</div>'+
+        '<div class="entry-desc">'+t(e.description)+'</div>'+
+        '<div class="entry-tags">'+tagPills+'</div>'+
+      '</div>';
+    }).join('');
+    return '<section class="cv-section" data-section="experience">'+sectionTitle('experience')+items+'</section>';
+  }
+
+  function buildProjects(){
+    if(!state.sections.projects) return '';
+    var visible = DATA.projects.filter(matchesTags);
+    var items = visible.map(function(p){
+      var highlights = p.highlights.map(function(h){ return '<li>'+t(h)+'</li>'; }).join('');
+      var skills = p.skills.map(function(s){ return '<span class="s-tag">'+esc(s)+'</span>'; }).join('');
+      return '<div class="project-card">'+
+        '<div class="project-head">'+
+          '<div><div class="project-name">'+t(p.title)+'</div><div class="project-org">'+esc(p.org)+'</div></div>'+
+          '<div class="project-period">'+esc(t(p.periodLabel))+'</div>'+
+        '</div>'+
+        '<div class="project-body">'+
+          '<p class="project-desc">'+t(p.description)+'</p>'+
+          '<ul class="highlights">'+highlights+'</ul>'+
+          '<div class="skills-row">'+skills+'</div>'+
+        '</div>'+
+      '</div>';
+    }).join('');
+    return '<section class="cv-section" data-section="projects">'+sectionTitle('projects')+items+'</section>';
+  }
+
+  function renderContent(){
+    document.getElementById('sidebar').innerHTML =
+      buildSkills() + buildEducation() + buildCertifications() + buildLanguages() + buildServices();
+    document.getElementById('main-column').innerHTML =
+      buildSummary() + buildExperience() + buildProjects();
+  }
+
+  function renderAll(){
+    document.documentElement.lang = state.lang;
+    document.documentElement.setAttribute('data-lang', state.lang);
+    renderToolbar();
+    renderHeaderBits();
+    renderContent();
+    renderPrintNote();
+  }
+
+  // ---------- Events (delegated) ----------
+  document.getElementById('toolbar').addEventListener('click', function(e){
+    var btn = e.target.closest('[data-action]');
+    if(!btn) return;
+    var action = btn.dataset.action;
+    if(action === 'set-lang'){
+      state.lang = btn.dataset.lang;
+    } else if(action === 'print'){
+      window.print();
+      return;
+    } else if(action === 'toggle-tag'){
+      var tg = btn.dataset.tag;
+      var idx = state.tags.indexOf(tg);
+      if(idx !== -1) state.tags.splice(idx,1); else state.tags.push(tg);
+    } else if(action === 'reset'){
+      state.tags = [];
+      Object.keys(state.sections).forEach(function(k){ state.sections[k] = true; });
+    } else {
+      return;
+    }
+    saveState();
+    renderAll();
+  });
+
+  document.getElementById('toolbar').addEventListener('change', function(e){
+    if(e.target.matches('[data-action="toggle-section"]')){
+      state.sections[e.target.dataset.key] = e.target.checked;
+      saveState();
+      renderAll();
+    }
+  });
+
+  renderAll();
+})();
+</script>
+
+</body>
+</html>
